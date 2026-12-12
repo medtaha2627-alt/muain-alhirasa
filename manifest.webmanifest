@@ -1,0 +1,20 @@
+{
+  "id": "./index.html",
+  "name": "المعين في الحراسة",
+  "short_name": "المعين",
+  "description": "تطبيق محلي لتدبير الحراسة العامة وتتبع المواظبة وشؤون التلاميذ",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#FBF8F2",
+  "theme_color": "#1B4332",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
